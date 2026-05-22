@@ -1,0 +1,9 @@
+Order_ID,Customer,Product,Sales,Region
+101,Ram,Laptop,50000,South
+102,Sita,Phone,25000,North
+103,Ram,Laptop,,South
+104,Arun,Tablet,15000,East
+104,Arun,Tablet,15000,East
+105,Meena,Phone,30000,west
+106,Kumar,Laptop,52000,South
+107,,Tablet,18000,East
